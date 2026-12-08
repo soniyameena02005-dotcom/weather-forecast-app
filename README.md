@@ -30,3 +30,7 @@ https://open-meteo.com/
 
 ## Developer
 Soniya Meena
+
+##Live Demo
+Check out the live Weather Forecast App:
+[Open Weather Forecast App](https://soniyameena02005-dotcom.github.io/weather-forecast-app/)
